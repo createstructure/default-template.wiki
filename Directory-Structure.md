@@ -1,7 +1,7 @@
 ## :octocat: Directory structure :octocat:
 
 ```
-$GITHUB_REPOSITORY
+
 ├── bin # source code
 │   └── default
 └── docs # documentation
